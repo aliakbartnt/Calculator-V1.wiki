@@ -13,9 +13,9 @@
  for message box
 
 ## instal package : 
- depends package 
-### open cmd and use this command : 
- win + r 
+# depends package 
+## open cmd and use this command : 
+ win + R 
   after type cmd
 ### pip install colorama
 https://pypi.org/project/colorama/
