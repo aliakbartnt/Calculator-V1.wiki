@@ -12,7 +12,7 @@
 ### os
  for message box
 
-## instal package : 
+## install package : 
 # depends package 
 ## open cmd and use this command : 
  win + R 
