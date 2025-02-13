@@ -13,17 +13,21 @@
  for message box
 
 ## install package : 
+
+you can use this : pip install -r requirments.txt
+
 # depends package 
 ## open cmd and use this command : 
  win + R 
   after type cmd
 ### pip install colorama
 https://pypi.org/project/colorama/
-### pip install winsound
+##i import this (its dont need install)
+###winsound
 https://docs.python.org/3/library/winsound.html
-### pip install time
+###time
 https://docs.python.org/3/library/time.html
-### pip install ctypes
+###ctypes
 https://docs.python.org/3/library/ctypes.html
 
 ***
