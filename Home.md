@@ -23,14 +23,14 @@ you can use this : pip install -r requirments.txt
 ### pip install colorama
 https://pypi.org/project/colorama/
 
-##i import this (its dont need install)
-###winsound
+## i import this (its dont need install)
+### winsound
 https://docs.python.org/3/library/winsound.html
 
-###time
+### time
 https://docs.python.org/3/library/time.html
 
-###ctypes
+### ctypes
 https://docs.python.org/3/library/ctypes.html
 
 
