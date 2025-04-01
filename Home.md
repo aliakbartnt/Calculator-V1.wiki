@@ -13,7 +13,7 @@
  for message box
 
 ## install package : 
-just open main.py its autmatic download everything 
+just open main.py its automatic download everything 
 or
 you can use this : pip install -r requirments.txt
 
