@@ -13,7 +13,8 @@
  for message box
 
 ## install package : 
-
+just open main.py its autmatic download everything 
+or
 you can use this : pip install -r requirments.txt
 
 # depends package 
@@ -32,6 +33,8 @@ https://docs.python.org/3/library/time.html
 
 ### ctypes
 https://docs.python.org/3/library/ctypes.html
+### yaml
+https://pypi.org/project/PyYAML/
 
 
 ***
